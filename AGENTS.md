@@ -12,6 +12,7 @@
 - Keep fork-specific changes in this repository. Do not silently submit fork changes to SamsungLabs or represent them as upstream-approved.
 - Preserve upstream commit ancestry and attribution during synchronization. Prefer fast-forward updates of the upstream mirror. Never force-push, rebase shared history, or rewrite upstream commits.
 - Keep OmniCortex integration code, evaluation orchestration, and product/UI logic in `HelaFaye/OmniCortex`. LittleBit owns the quantization/training implementation and its own implementation tests.
+- Do not develop an independently licensable clean-room alternative inside this inherited CC BY-NC fork. Any such future work must start in a separate repository with isolated history and provenance, after the current fork/OmniCortex migration; see `FORK_MAINTENANCE.md` and OmniCortex issue #68.
 
 ## Licensing and provenance
 

@@ -59,3 +59,12 @@ b6acb8ef8159e4a394c43edaac54134b653435d9
 ```
 
 There are no fork-only source commits or development branches yet. The next implementation work should be isolated on focused branches, with the upstream base and local delta explicit in each pull request.
+
+
+## Future independent low-bit implementation (separate workstream)
+
+A clean-room, independently licensable low-bit training/inference implementation is a possible future project after the LittleBit fork is maintained and OmniCortex consumes a reviewed immutable fork pin. It is **not** an implementation task for this repository.
+
+Because this repository inherits SamsungLabs/LittleBit's CC BY-NC 4.0-covered code and history, the alternative must begin in a separate repository with isolated source, Git history, dependencies, design records, and contributor provenance. Do not copy, translate, port, or adapt code from SamsungLabs/LittleBit or this fork into that workstream. Start with an independently authored algorithm/design specification and public research references; assess patents and other non-copyright rights with qualified counsel before making commercial or freedom-to-operate claims. Clean-room process alone does not guarantee patent freedom or a particular copyright outcome.
+
+The planning and acceptance gates are tracked in [OmniCortex issue #68](https://github.com/HelaFaye/OmniCortex/issues/68). The work must remain sequenced after the current fork-maintenance and OmniCortex migration milestones.
